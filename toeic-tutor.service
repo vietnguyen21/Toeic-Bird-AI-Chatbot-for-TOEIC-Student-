@@ -1,0 +1,13 @@
+[Unit]
+Description=Multi-LLM TOEIC Tutor Backend
+After=network.target
+
+[Service]
+User=vietnguyen
+WorkingDirectory=/home/vietnguyen/Workspace/multi-llm
+EnvironmentFile=/home/vietnguyen/Workspace/multi-llm/.env
+ExecStart=/home/vietnguyen/Workspace/multi-llm/venv/bin/uvicorn backend.app.main:app --host 0.0.0.0 --port 9000
+Restart=always
+
+[Install]
+WantedBy=multi-user.target

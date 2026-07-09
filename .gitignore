@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+venv/
+.venv/
+.env
+.env.*
+!.env.example
+.pytest_cache/
+*.db
+
+# Node
+node_modules/
+.next/
+*.tsbuildinfo
+
+# IDE
+.claude/
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build
+*.tar.gz
+*.bak
+
+# Logs
+*.log
+.llm_traces/
