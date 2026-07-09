@@ -2,6 +2,7 @@
   <img src="https://raw.githubusercontent.com/yourusername/multi-llm/main/frontend/public/icons/toucan.png" width="80" alt="Toeic Bird"/>
   <h1>Multi-LLM TOEIC Tutor</h1>
   <p><strong>Personalized TOEIC learning assistant powered by multiple LLMs</strong></p>
+  <p><strong>http://boptoeic.duckdns.org/</strong></p>
   <p>
     <img src="https://img.shields.io/badge/Python-3.12-blue?logo=python" alt="Python"/>
     <img src="https://img.shields.io/badge/TypeScript-5.0-blue?logo=typescript" alt="TypeScript"/>
